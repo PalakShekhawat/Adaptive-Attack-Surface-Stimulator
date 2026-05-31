@@ -1,0 +1,5 @@
+flask
+pymysql
+cryptography
+pycryptodome
+requests
